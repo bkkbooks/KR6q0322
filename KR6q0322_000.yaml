@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0322/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 佛祖大願力直欲盡大地罔不正覺諸老弘提此令以津筏叔運最切傳至圓照一大震焯文武火所鍛鍊昱霅半天下希叟禪師曇公錚然金釘子𤼭炳炳叢林間皆曰是力能撑拓吾宗門者暨四主名剎力振頽俗增耀家法巨公碩儒悉起敬信雲緇傾服化行日以東闍維舍利流珠得片骸尚知寶惜則椎拂所舉其願見者宜衆矣是録既鋟梓江湖以余嘗親近師于瑞巖俾於篇端托不朽余惟師之願力亘劫不泯會有卒然開悟于展卷間者若因余言所不能述以求師之所不容言是在覽者高著眼歲在屠維單閼嘉平日前進士趙孟何謹序
   hash: sha256:b493d66ff8c121bfcf9c82af5a4889ae0b29fd63ad8c0f584e9fe7db9a3f7a6b
   markers:
   - {type: 序, offset: 0, content: No. 1389-A, id: KR6q0322_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 希叟紹曇禪師語錄
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X70/X70n1389.xml
     old_id: X70n1389
-hash: sha256:2a83bda127f4c3afb9e0f1223fa5dfd75490cc9454abbc2af05d1cde600c4385
+hash: sha256:006835633706a0bdbde8ce4b26aa80d422d988ae6cf4f2d220f665724eaca63a
